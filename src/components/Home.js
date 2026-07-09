@@ -20,14 +20,11 @@ function Home() {
   </span>
         </h1>
 
-      <marquee
-        direction="left"
-        scrollamount="8"
-      >
-      <h1 className="moving-text">
-      Frontend React Developer
-      </h1>
-      </marquee>
+      <div className="moving-text">
+        <h1>
+        Frontend Developer | React Developer
+        </h1>
+        </div>
 
         <p>
           An aspiring [Frontend Developer / Software Engineer and Data Analyst] pursuing
