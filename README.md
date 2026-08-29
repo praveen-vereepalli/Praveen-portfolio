@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# Praveen-portfolio
+I am a passionate and results-driven Developer dedicated to building clean, accessible, and user-centric digital experiences. I specialize in turning complex problems into intuitive, high-performing web applications. Whether it's crafting responsive front-end interfaces or designing  portfolio
+>>>>>>> 03b9a35afe07727ff4f273ea948707ab97599a3c
